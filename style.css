@@ -1,0 +1,221 @@
+body {
+    body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1f3a;
+    color: white;
+}
+}
+
+/* Navbar */
+
+header {
+    background: #ff5722;
+    padding: 15px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-buttons button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-buttons button:hover {
+    transform: scale(1.05);
+
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+/* Food Menu */
+
+.menu {
+    padding: 40px;
+}
+
+.food-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.food-card {
+    background:#13294b;
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food-card button {
+    background: linear-gradient(45deg, #ff9800, #ff5722);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Popup */
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.popup-content {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    margin: 100px auto;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.popup-content input {
+    width: 90%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.popup-content button {
+    width: 100%;
+    padding: 10px;
+    background: #ff5722;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.close {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* Veg & Non Veg Buttons */
+
+.food-type-buttons {
+    margin-top: 20px;
+}
+
+.food-type-buttons button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.veg-btn {
+    background: linear-gradient(45deg, #00b09b, #96c93d);
+}
+
+.nonveg-btn {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+/* Accordion Menu */
+
+.accordion-container {
+    margin-top: 30px;
+}
+
+.accordion {
+    margin-bottom: 20px;
+}
+
+.accordion-btn {
+    width: 250px;
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+.accordion-content {
+    display: none;
+    background: #13294b;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    width: 220px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.accordion-content p {
+    padding: 10px;
+    border-bottom: 1px solid #ffffff33;
+}
+
+.welcome-message {
+
+    text-align: center;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: white;
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    background: linear-gradient(to right, #ff9800, #ff5722);
+
+    border-radius: 10px;
+
+    width: 60%;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    display: none;
+}

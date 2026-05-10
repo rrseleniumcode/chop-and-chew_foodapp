@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chop and Chew</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h1>🍔 Chop and Chew</h1>
+
+            <div class="nav-buttons">
+                <button onclick="document.getElementById('registerPopup').style.display='block'">
+                    Register
+                </button>
+
+                <button onclick="document.getElementById('loginPopup').style.display='block'">
+                    Login
+                </button>
+
+                <button onclick="logoutUser()" id="logoutButton" style="display: none;">
+                    Logout
+                </button>
+
+                <button id="cartButton">
+                    Cart (<span id="cartCount">0</span>)
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+        <!-- Hero Section -->
+<div id="welcomeMessage" class="welcome-message"></div>
+<section class="hero">
+    <h2>Delicious Food Delivered Fast</h2>
+
+    <p>Fresh meals from our cloud kitchen</p>
+
+    <div class="accordion-container">
+
+    <!-- Veg Section -->
+
+    <div class="accordion">
+
+        <button class="accordion-btn veg-btn" onclick="toggleVegMenu()">
+            🟢 Veg +
+        </button>
+
+        <div class="accordion-content" id="vegMenu">
+
+            <p onclick="addMenuItem('Paneer Burger')">Paneer Burger</p>
+
+            <p onclick="addMenuItem('Veg Pizza')">Veg Pizza</p>
+
+            <p onclick="addMenuItem('Veg Pasta')">Veg Pasta</p>
+
+        </div>
+
+    </div>
+
+    <!-- Non Veg Section -->
+
+    <div class="accordion">
+
+        <button class="accordion-btn nonveg-btn" onclick="toggleNonVegMenu()">
+            🔴 Non Veg +
+        </button>
+
+        <div class="accordion-content" id="nonVegMenu">
+
+            <p onclick="addMenuItem('Chicken Burger')">Chicken Burger</p>
+
+            <p onclick="addMenuItem('Chicken Pizza')">Chicken Pizza</p>
+
+            <p onclick="addMenuItem('Chicken Pasta')">Chicken Pasta</p>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+    <!-- Food Menu -->
+    <section class="menu">
+        <h2>Popular Dishes</h2>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Burger">
+
+                <h3>Cheese Burger</h3>
+
+                <p>₹199</p>
+
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Pizza">
+
+                <h3>Pizza</h3>
+
+                <p>₹299</p>
+
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" alt="Pasta">
+
+                <h3>Pasta</h3>
+
+                <p>₹249</p>
+
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Registration Popup -->
+    <div class="popup" id="registerPopup">
+        <div class="popup-content">
+
+            <span class="close" onclick="closePopup()">&times;</span>
+
+            <h2>Register</h2>
+
+<!-- STEP 1 -->
+
+<div id="emailStep">
+
+    <input type="email" id="registerEmail" placeholder="Enter Email">
+
+    <button onclick="showPasswordStep()">
+        Next
+    </button>
+
+</div>
+
+<!-- STEP 2 -->
+
+<div id="passwordStep" style="display: none;">
+
+    <input type="password" id="registerPassword" placeholder="Create Password">
+
+    <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+    <button onclick="registerUser()">
+        Create Account
+    </button>
+
+</div>
+
+        </div>
+    </div>
+
+    <!-- Login Popup -->
+    <div class="popup" id="loginPopup">
+        <div class="popup-content">
+
+            <span class="close" onclick="closeLogin()">&times;</span>
+
+            <h2>Login</h2>
+
+            <input type="email" id="loginEmail" placeholder="Enter Email">
+
+            <input type="password" id="loginPassword" placeholder="Enter Password">
+
+            <button onclick="loginUser()">
+                Login
+        </button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
